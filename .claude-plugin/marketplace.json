@@ -1,0 +1,1157 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cascade-ai-ml-engineering",
+  "owner": {
+    "name": "Josh Weaver",
+    "email": "joshua.r.weaver@gmail.com"
+  },
+  "metadata": {
+    "description": "ai_ml_engineering",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "benjaminjackson-ai-engineering-skills",
+      "source": {
+        "source": "github",
+        "repo": "benjaminjackson/ai-engineering-skills"
+      },
+      "description": "Claude Code skills specialized for AI engineering tasks, model training, and deployment.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-ml",
+        "engineering",
+        "specialization",
+        "ai-engineering",
+        "machine-learning",
+        "skills",
+        "deployment",
+        "training"
+      ]
+    },
+    {
+      "name": "vercel-ai-1",
+      "source": {
+        "source": "github",
+        "repo": "vercel/a"
+      },
+      "description": "Example and guidance for developing AI functions with Vercel AI SDK. Shows best practices for serverless AI function implementation.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-functions",
+        "examples",
+        "serverless",
+        "vercel",
+        "development"
+      ]
+    },
+    {
+      "name": "forrestchang-andrej-karpathy-skills",
+      "source": {
+        "source": "github",
+        "repo": "forrestchang/andrej-karpathy-skills"
+      },
+      "description": "Best practices and principles based on Andrej Karpathy's approach to AI and software engineering. Reference guide for applied AI development.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-best-practices",
+        "engineering-principles",
+        "reference",
+        "guidelines",
+        "best-practices",
+        "ai",
+        "karpathy",
+        "principles"
+      ]
+    },
+    {
+      "name": "anthropics-life-sciences",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/life-sciences"
+      },
+      "description": "Marketplace and repository for MCP servers tailored to life sciences, biotech, and medical research applications.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "life-sciences",
+        "biotech",
+        "marketplace",
+        "healthcare",
+        "research"
+      ]
+    },
+    {
+      "name": "dwsy-ai-runtime",
+      "source": {
+        "source": "github",
+        "repo": "Dwsy/ai-runtime"
+      },
+      "description": "CodeConscious cognitive-aware AI programming assistant system for intelligent code generation and development.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-code-gen",
+        "cognitive-computing",
+        "dev-assistance",
+        "ai-runtime",
+        "code-generation",
+        "cognitive-ai",
+        "programming-assistant"
+      ]
+    },
+    {
+      "name": "voxel51-fiftyone-skills",
+      "source": {
+        "source": "github",
+        "repo": "voxel51/fiftyone-skills"
+      },
+      "description": "Agent skills for computer vision workflows using FiftyOne. Enables AI-assisted data curation and model evaluation.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "computer-vision",
+        "ml-ops",
+        "data-annotation",
+        "computer vision",
+        "data curation",
+        "model evaluation",
+        "fiftyone"
+      ]
+    },
+    {
+      "name": "alchaincyf-taleb-skill",
+      "source": {
+        "source": "github",
+        "repo": "alchaincyf/taleb-skill"
+      },
+      "description": "Skill applying Nassim Taleb's risk philosophy and antifragility principles to decision-making and strategy analysis.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "strategy",
+        "risk-analysis",
+        "philosophy",
+        "taleb",
+        "risk",
+        "antifragility",
+        "decision-making"
+      ]
+    },
+    {
+      "name": "hotvect-hotvect",
+      "source": {
+        "source": "github",
+        "repo": "hotvect/hotvec"
+      },
+      "description": "Feature engineering and serving library for Vowpal Wabbit machine learning workflows.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ml-ops",
+        "feature-engineering",
+        "machine-learning",
+        "vowpal-wabbit"
+      ]
+    },
+    {
+      "name": "chrisvoncsefalvay-funsloth",
+      "source": {
+        "source": "github",
+        "repo": "chrisvoncsefalvay/funsloth"
+      },
+      "description": "Streamlined fine-tuning management tool using Unsloth. Makes model customization and optimization accessible and efficient for AI practitioners.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "model-fine-tuning",
+        "training",
+        "optimization",
+        "fine-tuning",
+        "unsloth",
+        "model training",
+        "ai optimization",
+        "llm customization"
+      ]
+    },
+    {
+      "name": "google-gemini-gemini-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "google-gemini/gemini-skills"
+      },
+      "description": "Build interactive applications using Google Gemini's multi-turn conversation and extended interaction capabilities. For creating conversational AI experiences.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "conversational-ai",
+        "api-integration",
+        "google-gemini",
+        "gemini",
+        "interactions",
+        "google",
+        "api"
+      ]
+    },
+    {
+      "name": "huifer-wellally-health",
+      "source": {
+        "source": "github",
+        "repo": "huifer/WellAlly-health"
+      },
+      "description": "Mental health and wellness analysis tool that identifies psychological patterns, assesses health status, and provides personalized recommendations integrated with sleep, exercise, and nutrition data.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "health-analytics",
+        "personalized-insights",
+        "wellness-tracking",
+        "mental-health",
+        "wellness",
+        "health-analysis",
+        "personalization",
+        "data-insights"
+      ]
+    },
+    {
+      "name": "notque-gemini-imagen",
+      "source": {
+        "source": "github",
+        "repo": "notque/gemini-imagen"
+      },
+      "description": "Claude Code plugin for AI-powered image generation using Google Gemini and Imagen APIs.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "image-generation",
+        "ai-media",
+        "api-integration",
+        "google-gemini",
+        "ai-images",
+        "imagery"
+      ]
+    },
+    {
+      "name": "fearovex-claude-config",
+      "source": {
+        "source": "github",
+        "repo": "fearovex/claude-conf"
+      },
+      "description": "Optical character recognition skill for extracting and processing text from images.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "image-processing",
+        "ocr",
+        "text-extraction",
+        "automation",
+        "vision"
+      ]
+    },
+    {
+      "name": "nevaberry-nevaberry-plugins",
+      "source": {
+        "source": "github",
+        "repo": "Nevaberry/nevaberry-plugins"
+      },
+      "description": "Knowledge patches and plugins for Claude covering recent language and framework updates. Fills training data gaps.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "knowledge-augmentation",
+        "plugin-system",
+        "ai-enhancement",
+        "plugins",
+        "knowledge",
+        "patches",
+        "frameworks",
+        "training"
+      ]
+    },
+    {
+      "name": "thedotmack-rad-mem",
+      "source": {
+        "source": "github",
+        "repo": "thedotmack/rad-mem"
+      },
+      "description": "Domain-flexible temporal intelligence system that applies advanced memory and context retention to any document corpus. Extract temporal patterns and relationships from text.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "knowledge-management",
+        "temporal-analysis",
+        "nlp",
+        "memory",
+        "temporal",
+        "document",
+        "intelligence",
+        "context"
+      ]
+    },
+    {
+      "name": "langchain-ai-langchain-skills-2",
+      "source": {
+        "source": "github",
+        "repo": "langchain-ai/langchain-skills"
+      },
+      "description": "Build AI applications with LangChain fundamentals including chains, prompts, and language model integration.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-ml",
+        "langchain",
+        "llm",
+        "ai",
+        "chains",
+        "prompts"
+      ]
+    },
+    {
+      "name": "wakanachan-preferred-natural-language",
+      "source": {
+        "source": "github",
+        "repo": "wakanachan/preferred-natural-language"
+      },
+      "description": "Natural language preference detection tool for AI assistants via MCP (Model Context Protocol).",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "mcp-server",
+        "language-detection",
+        "ai-configuration",
+        "language",
+        "preference",
+        "detection",
+        "mcp",
+        "localization"
+      ]
+    },
+    {
+      "name": "shubhamsaboo-awesome-llm-apps",
+      "source": {
+        "source": "github",
+        "repo": "shubhamsaboo/awesome-llm-apps"
+      },
+      "description": "Curated collection of practical LLM applications and resources for building with large language models.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "llm-apps",
+        "ai-reference",
+        "llm",
+        "applications",
+        "resources",
+        "ai-apps"
+      ]
+    },
+    {
+      "name": "itsmostafa-llm-engineering-skills",
+      "source": {
+        "source": "github",
+        "repo": "itsmostafa/llm-engineering-skills"
+      },
+      "description": "Specialized skills for LLM engineering tasks including model training, evaluation, fine-tuning, and deployment optimization.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-ml",
+        "model-engineering",
+        "llm",
+        "engineering",
+        "model-training",
+        "fine-tuning"
+      ]
+    },
+    {
+      "name": "braintrustdata-braintrust-claude-plugin",
+      "source": {
+        "source": "github",
+        "repo": "braintrustdata/braintrust-claude-plugin"
+      },
+      "description": "LLM evaluation, logging, and observability plugin for Braintrust. Monitor, test, and optimize AI model performance and outputs.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-evaluation",
+        "observability",
+        "testing",
+        "evaluation",
+        "logging",
+        "llm",
+        "monitoring"
+      ]
+    },
+    {
+      "name": "raveeshbhalla-dspy-gepa-logger",
+      "source": {
+        "source": "github",
+        "repo": "raveeshbhalla/dspy-gepa-logger"
+      },
+      "description": "Observable optimizer for DSPy with migration tools and dashboard integration for LLM pipeline monitoring.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "observability",
+        "llm-optimization",
+        "monitoring",
+        "dspy",
+        "logging",
+        "optimization"
+      ]
+    },
+    {
+      "name": "xiaoconstantine-rlm-go",
+      "source": {
+        "source": "github",
+        "repo": "XiaoConstantine/rlm-go"
+      },
+      "description": "Go implementation of Recursive Language Models for inference-time scaling, enabling arbitrarily long context processing in language models.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "llm-optimization",
+        "inference",
+        "golang",
+        "rlm",
+        "go",
+        "language-models",
+        "scaling"
+      ]
+    },
+    {
+      "name": "rand-rlm-claude-code",
+      "source": {
+        "source": "github",
+        "repo": "rand/rlm-claude-code"
+      },
+      "description": "Recursive Language Model integration for Claude Code with intelligent multi-provider routing and unbounded context handling.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "llm-orchestration",
+        "routing-logic",
+        "context-optimization",
+        "llm-routing",
+        "multi-provider",
+        "context-management",
+        "integration",
+        "optimization"
+      ]
+    },
+    {
+      "name": "xixu-me-skills-3",
+      "source": {
+        "source": "github",
+        "repo": "xixu-me/skills"
+      },
+      "description": "Skill for running Claude Code through LiteLLM Copilot, enabling flexible LLM routing and cost optimization.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "llm-orchestration",
+        "cost-optimization",
+        "integration",
+        "litellm",
+        "llm-routing",
+        "copilot",
+        "claude"
+      ]
+    },
+    {
+      "name": "tjc-lp-sanzaru",
+      "source": {
+        "source": "github",
+        "repo": "TJC-LP/sanzaru"
+      },
+      "description": "Lightweight multimodal MCP server built with OpenAI API for enhanced Claude Code capabilities.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "mcp-server",
+        "multimodal-ai",
+        "openai-integration",
+        "multimodal",
+        "openai",
+        "lightweight",
+        "integration"
+      ]
+    },
+    {
+      "name": "designnotdrum-brain-jar",
+      "source": {
+        "source": "github",
+        "repo": "designnotdrum/brain-jar"
+      },
+      "description": "Claude Code plugins for enhanced agent memory management and semantic search capabilities.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "memory-management",
+        "vector-search",
+        "agent-tools",
+        "memory",
+        "search",
+        "agent",
+        "claude code",
+        "storage"
+      ]
+    },
+    {
+      "name": "b17z-sage",
+      "source": {
+        "source": "github",
+        "repo": "b17z/sage"
+      },
+      "description": "Persistent semantic memory system for Claude Code with automatic checkpoints, knowledge persistence, and failure recovery across sessions.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "memory-system",
+        "persistence",
+        "knowledge-management",
+        "memory",
+        "semantic",
+        "persistent",
+        "checkpoint",
+        "recovery"
+      ]
+    },
+    {
+      "name": "homericintelligence-projectodyssey",
+      "source": {
+        "source": "github",
+        "repo": "HomericIntelligence/ProjectOdyssey"
+      },
+      "description": "Training framework written in Mojo for building and optimizing machine learning models.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ml-framework",
+        "training",
+        "performance",
+        "mojo",
+        "machine learning",
+        "framework"
+      ]
+    },
+    {
+      "name": "rubenbranco-wandb-plot-skill",
+      "source": {
+        "source": "github",
+        "repo": "RubenBranco/WANDB-Plot-Skill"
+      },
+      "description": "Claude skill for downloading Weights & Biases plots and generating metric charts from experiment runs.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "data-analytics",
+        "ml-ops",
+        "visualization",
+        "weights-biases",
+        "metrics",
+        "charts",
+        "analytics",
+        "ml"
+      ]
+    },
+    {
+      "name": "zenml-io-skills",
+      "source": {
+        "source": "github",
+        "repo": "zenml-io/skills"
+      },
+      "description": "AI coding agent skills for ZenML MLOps workflows, pipeline setup, and quick wins in ML engineering.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "mlops",
+        "code-gen",
+        "workflow",
+        "zenml",
+        "pipeline",
+        "ml-engineering"
+      ]
+    },
+    {
+      "name": "huggingface-skills",
+      "source": {
+        "source": "github",
+        "repo": "huggingface/skills"
+      },
+      "description": "Integrate Hugging Face models, datasets, and transformers to power AI agents with NLP and ML capabilities.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ml-integration",
+        "nlp",
+        "model-hub",
+        "hugging-face",
+        "transformers",
+        "ml-models"
+      ]
+    },
+    {
+      "name": "pluginagentmarketplace-custom-plugin-machine-learning",
+      "source": {
+        "source": "github",
+        "repo": "pluginagentmarketplace/custom-plugin-machine-learnin"
+      },
+      "description": "ML model development and training toolkit for Claude Code.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "machine-learning",
+        "model-development",
+        "ai-tools",
+        "ml",
+        "models",
+        "training",
+        "ai"
+      ]
+    },
+    {
+      "name": "ralle1976-claude-code-multimodel",
+      "source": {
+        "source": "github",
+        "repo": "Ralle1976/claude-code-multimodel"
+      },
+      "description": "Claude Code plugin supporting multiple AI providers including OpenAI Codex and Gemini with unified CLI interface.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "multi-model",
+        "api-integration",
+        "cli-tools",
+        "multi-provider",
+        "openai",
+        "gemini",
+        "cli",
+        "chat"
+      ]
+    },
+    {
+      "name": "johnlindquist-claude",
+      "source": {
+        "source": "github",
+        "repo": "johnlindquist/claude"
+      },
+      "description": "Integrates Gemini image processing with Claude for visual analysis and generation tasks. Enables multimodal image workflows.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "image-processing",
+        "multimodal-ai",
+        "integration",
+        "gemini",
+        "image",
+        "vision",
+        "multimodal"
+      ]
+    },
+    {
+      "name": "wayfind-intent-engine",
+      "source": {
+        "source": "github",
+        "repo": "wayfind/intent-engine"
+      },
+      "description": "LLM-powered tool for parsing and interpreting user intent from natural language inputs. Helps route requests and understand user goals in conversational systems.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "nlp",
+        "intent-recognition",
+        "llm",
+        "intent-parsing",
+        "conversation",
+        "routing"
+      ]
+    },
+    {
+      "name": "p988744-nlp-skills",
+      "source": {
+        "source": "github",
+        "repo": "p988744/nlp-skills"
+      },
+      "description": "Marketplace for NLP-focused skills and LLM fine-tuning guidance within Claude Code workflows.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "nlp",
+        "llm-training",
+        "fine-tuning",
+        "language-models",
+        "training",
+        "skills"
+      ]
+    },
+    {
+      "name": "pleaseprompto-notebooklm-skill",
+      "source": {
+        "source": "github",
+        "repo": "pleaseprompto/notebooklm-skill"
+      },
+      "description": "Integration with Google's NotebookLM for AI-powered document analysis, audio generation, and research assistance.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "notebooklm-integration",
+        "research-tools",
+        "audio-generation",
+        "notebooklm",
+        "research",
+        "audio",
+        "analysis",
+        "google"
+      ]
+    },
+    {
+      "name": "langfuse-skills",
+      "source": {
+        "source": "github",
+        "repo": "langfuse/skills"
+      },
+      "description": "Official skill collection from Langfuse for LLM observability, monitoring, and debugging within Claude workflows.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "observability",
+        "llm-tools",
+        "debugging",
+        "langfuse",
+        "monitoring",
+        "llm-debugging",
+        "tracing"
+      ]
+    },
+    {
+      "name": "openrouterteam-agent-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "openrouterteam/agent-skills"
+      },
+      "description": "TypeScript SDK integration skills for OpenRouter-powered agents. Facilitates programmatic AI model access.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "sdk-integration",
+        "typescript",
+        "api-client",
+        "sdk",
+        "openrouter",
+        "api integration"
+      ]
+    },
+    {
+      "name": "autogame-17-capability-evolver",
+      "source": {
+        "source": "github",
+        "repo": "autogame-17/capability-evolver"
+      },
+      "description": "AI skill for iteratively enhancing and evolving system capabilities and model performance.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-optimization",
+        "system-improvement",
+        "capability-management",
+        "capability-evolution",
+        "ai-improvement",
+        "performance-tuning",
+        "optimization"
+      ]
+    },
+    {
+      "name": "babushkai-jitrl-skill",
+      "source": {
+        "source": "github",
+        "repo": "babushkai/jitrl-skill"
+      },
+      "description": "Experience-based learning skill providing Claude persistent memory—stores and recalls past successes and failures for adaptive coding.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "persistent-memory",
+        "adaptive-learning",
+        "skill-enhancement",
+        "memory",
+        "learning",
+        "persistent",
+        "claude",
+        "skill"
+      ]
+    },
+    {
+      "name": "hanzoai-persona",
+      "source": {
+        "source": "github",
+        "repo": "hanzoai/persona"
+      },
+      "description": "Framework providing loaders, schemas, and validation tools for building and managing AI personality profiles.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-framework",
+        "schema-validation",
+        "personality-systems",
+        "persona",
+        "framework",
+        "validation",
+        "schema",
+        "profiles"
+      ]
+    },
+    {
+      "name": "byborgai-prompt-collection",
+      "source": {
+        "source": "github",
+        "repo": "ByborgAI/prompt-collection"
+      },
+      "description": "Curated collection of prompts for Claude. Useful for bootstrapping effective workflows and finding optimized prompt templates.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "prompt-engineering",
+        "templates",
+        "collection",
+        "prompts",
+        "curated",
+        "optimization"
+      ]
+    },
+    {
+      "name": "f-awesome-chatgpt-prompts-1",
+      "source": {
+        "source": "github",
+        "repo": "f/awesome-chatgpt-prompts"
+      },
+      "description": "Searches and retrieves curated ChatGPT prompts from a community-driven database. Helps find pre-written prompts for common tasks without writing from scratch.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "prompt-library",
+        "ai-tools",
+        "knowledge-retrieval",
+        "prompts",
+        "chatgpt",
+        "ai",
+        "lookup",
+        "templates"
+      ]
+    },
+    {
+      "name": "humania-org-humanize",
+      "source": {
+        "source": "github",
+        "repo": "humania-org/humanize"
+      },
+      "description": "Framework for optimizing AI prompt engineering and agent behavior to maximize output quality.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "prompt-optimization",
+        "ai-improvement",
+        "agent-tuning",
+        "prompt-engineering",
+        "ai",
+        "agents",
+        "optimization",
+        "llm"
+      ]
+    },
+    {
+      "name": "jongwony-epistemic-protocols",
+      "source": {
+        "source": "github",
+        "repo": "jongwony/epistemic-protocols"
+      },
+      "description": "Structured protocols for improving human-AI interaction quality at decision points. Establishes epistemic standards and reasoning frameworks for Claude workflows.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-reasoning",
+        "quality-assurance",
+        "frameworks",
+        "epistemic",
+        "reasoning",
+        "protocols",
+        "decision-making",
+        "ai-interaction"
+      ]
+    },
+    {
+      "name": "kalyanikhandare29-agent-skills-for-context-engineering",
+      "source": {
+        "source": "github",
+        "repo": "Kalyanikhandare29/Agent-Skills-for-Context-Engineerin"
+      },
+      "description": "Expert skills for optimizing AI agent systems through advanced context engineering and information management.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-optimization",
+        "context-management",
+        "agent-systems",
+        "context",
+        "engineering",
+        "agent",
+        "optimization",
+        "ai"
+      ]
+    },
+    {
+      "name": "kinneyyan-prompts",
+      "source": {
+        "source": "github",
+        "repo": "kinneyyan/prompts"
+      },
+      "description": "Curated collection of rules, workflows, configurations, and prompts optimized for coding agents like Cline and Claude Code.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "prompt-engineering",
+        "agent-configuration",
+        "prompts",
+        "workflows",
+        "rules",
+        "configuration",
+        "coding-agents"
+      ]
+    },
+    {
+      "name": "minipuft-claude-prompts",
+      "source": {
+        "source": "github",
+        "repo": "minipuft/claude-prompts"
+      },
+      "description": "MCP prompt template server with hot-reload and thinking frameworks. Helps teams build and test reusable prompt patterns with quality gates.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "prompt-engineering",
+        "workflow-optimization",
+        "template-library",
+        "prompts",
+        "templates",
+        "thinking-frameworks",
+        "quality-gates",
+        "hot-reload"
+      ]
+    },
+    {
+      "name": "neolabhq-context-engineering-kit",
+      "source": {
+        "source": "github",
+        "repo": "NeoLabHQ/context-engineering-k"
+      },
+      "description": "Hand-crafted Claude Code Skills for improving agent quality. Compatible with OpenCode, Cursor, Antigravity, and Gemini CLI.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "prompt-engineering",
+        "agent-optimization",
+        "plugin-ecosystem",
+        "context",
+        "engineering",
+        "skills",
+        "agents",
+        "prompt"
+      ]
+    },
+    {
+      "name": "tanweai-pua",
+      "source": {
+        "source": "github",
+        "repo": "tanweai/pua"
+      },
+      "description": "PUA is a framework for building and managing AI agent prompts and behaviors. Supports multilingual prompt engineering and agent configuration.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "prompt-engineering",
+        "agent-framework",
+        "configuration",
+        "framework",
+        "agents",
+        "prompts",
+        "ai",
+        "engineering"
+      ]
+    },
+    {
+      "name": "f-prompts-chat",
+      "source": {
+        "source": "github",
+        "repo": "f/prompts.cha"
+      },
+      "description": "Open-source community platform for sharing, discovering, and collecting AI prompts with self-hosting capabilities for organizations. Enables privacy-first prompt management.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "prompt-management",
+        "collaborative-platform",
+        "privacy",
+        "prompts",
+        "community",
+        "open source",
+        "self-hosted",
+        "ai"
+      ]
+    },
+    {
+      "name": "jtsylve-claude-experiments",
+      "source": {
+        "source": "github",
+        "repo": "jtsylve/claude-experiments"
+      },
+      "description": "Curated marketplace for Claude Code optimization plugins featuring state machine-based prompt optimization. Designed for performance tuning.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-optimization",
+        "prompt-engineering",
+        "performance-tuning",
+        "optimization",
+        "prompts",
+        "experiments",
+        "state-machine",
+        "performance"
+      ]
+    },
+    {
+      "name": "pytorch-pytorch-2",
+      "source": {
+        "source": "github",
+        "repo": "pytorch/pytorch"
+      },
+      "description": "Implements AT dispatch mechanism v2 for PyTorch kernel registration and operator dispatching. For PyTorch core contributors optimizing operator routing.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "pytorch-core",
+        "kernel-dispatch",
+        "performance",
+        "pytorch",
+        "dispatch",
+        "kernel",
+        "operator",
+        "registration"
+      ]
+    },
+    {
+      "name": "hardikpandya-stop-slop",
+      "source": {
+        "source": "github",
+        "repo": "hardikpandya/stop-slop"
+      },
+      "description": "Quality assurance tool for AI-generated content. Helps identify and filter low-quality outputs from language models.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "content-filtering",
+        "quality-control",
+        "ai-output-validation",
+        "content-quality",
+        "ai-filter",
+        "slop-detection",
+        "quality-assurance",
+        "validation"
+      ]
+    },
+    {
+      "name": "wshobson-agents-1",
+      "source": {
+        "source": "github",
+        "repo": "wshobson/agents"
+      },
+      "description": "Guidance on building Retrieval-Augmented Generation systems that combine large language models with document retrieval. Enables AI agents to reference external knowledge bases and provide grounded responses.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "llm-architecture",
+        "knowledge-retrieval",
+        "ai-patterns",
+        "rag",
+        "retrieval-augmented-generation",
+        "llm",
+        "embeddings",
+        "knowledge-base"
+      ]
+    },
+    {
+      "name": "dnvriend-gemini-file-search-tool",
+      "source": {
+        "source": "github",
+        "repo": "dnvriend/gemini-file-search-tool"
+      },
+      "description": "Production-ready CLI and Python library for Google's Gemini File Search API with fully managed RAG for document search and Q&A.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "rag-system",
+        "document-search",
+        "ai-tool",
+        "gemini",
+        "rag",
+        "search",
+        "document",
+        "api",
+        "python",
+        "cli"
+      ]
+    },
+    {
+      "name": "davidkiss-smart-ai-skills",
+      "source": {
+        "source": "github",
+        "repo": "davidkiss/smart-ai-skills"
+      },
+      "description": "Provides reflection and reasoning capabilities for AI-powered workflows. Enables more intelligent decision-making in automated processes.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "ai-reasoning",
+        "workflow-intelligence",
+        "ai",
+        "reasoning",
+        "reflection",
+        "automation",
+        "intelligence"
+      ]
+    },
+    {
+      "name": "199-biotechnologies-claude-deep-research-skill",
+      "source": {
+        "source": "github",
+        "repo": "199-biotechnologies/claude-deep-research-skill"
+      },
+      "description": "AI skill for conducting comprehensive research and analysis tasks. Enables deep information gathering and synthesis for complex research workflows.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "research",
+        "analysis",
+        "information-gathering",
+        "ai-skill",
+        "investigation",
+        "synthesis"
+      ]
+    },
+    {
+      "name": "lllllllama-ai-paper-reproduction-skill",
+      "source": {
+        "source": "github",
+        "repo": "lllllllama/ai-paper-reproduction-skill"
+      },
+      "description": "AI paper reproduction skill for resolving and analyzing research paper context and dependencies.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "research-tools",
+        "ai-papers",
+        "automation",
+        "research",
+        "papers",
+        "ai",
+        "reproduction",
+        "context"
+      ]
+    },
+    {
+      "name": "wzkariampuzha-claude-skills",
+      "source": {
+        "source": "github",
+        "repo": "wzkariampuzha/claude-skills"
+      },
+      "description": "Custom skill modules for specialized Claude workflows—extensible tools for targeted AI capabilities.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "skill-modules",
+        "workflow-extension",
+        "customization",
+        "skills",
+        "custom",
+        "workflow",
+        "claude",
+        "extension"
+      ]
+    },
+    {
+      "name": "delphine-l-claude-global",
+      "source": {
+        "source": "github",
+        "repo": "delphine-l/claude_global"
+      },
+      "description": "Token efficiency optimization techniques and utilities for Claude. Helps reduce token consumption in AI workflows.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "token-optimization",
+        "performance",
+        "efficiency",
+        "tokens",
+        "optimization",
+        "claude"
+      ]
+    },
+    {
+      "name": "pcircle-ai-toonify-mcp",
+      "source": {
+        "source": "github",
+        "repo": "PCIRCLE-AI/toonify-mcp"
+      },
+      "description": "Automatic token optimization and compression for Claude Code and workflows, supporting structured data and source code reduction.",
+      "category": "ai_ml_engineering",
+      "tags": [
+        "token-management",
+        "performance-optimization",
+        "token-optimization",
+        "compression",
+        "efficiency",
+        "cost-reduction",
+        "mcp"
+      ]
+    }
+  ]
+}
